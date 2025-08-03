@@ -1,0 +1,16 @@
+{
+  "History": [
+    {
+      "question": "What year did World War II end?",
+      "options": ["1943", "1945", "1950", "1939"],
+      "answer": 1
+    }
+  ],
+  "General Knowledge": [
+    {
+      "question": "What is the capital of France?",
+      "options": ["London", "Berlin", "Paris", "Madrid"],
+      "answer": 2
+    }
+  ]
+}
